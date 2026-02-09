@@ -1,0 +1,68 @@
+Configuration on demand is an incubating feature.
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:generateDebugResources UP-TO-DATE
+> Task :app:packageDebugResources UP-TO-DATE
+> Task :app:processDebugNavigationResources UP-TO-DATE
+> Task :app:parseDebugLocalResources UP-TO-DATE
+> Task :app:generateDebugRFile UP-TO-DATE
+
+> Task :app:compileDebugKotlin FAILED
+e: file:///D:/music/app/src/main/java/com/example/music/service/AutoProcessingService.kt:48:13 Unresolved reference 'createNotificationChannel'.
+e: file:///D:/music/app/src/main/java/com/example/music/service/AutoProcessingService.kt:58:21 Unresolved reference 'createNotification'.
+e: file:///D:/music/app/src/main/java/com/example/music/service/AutoProcessingService.kt:62:50 Unresolved reference 'createNotification'.
+e: file:///D:/music/app/src/main/java/com/example/music/service/AutoProcessingService.kt:73:21 Unresolved reference 'broadcastStatus'.
+e: file:///D:/music/app/src/main/java/com/example/music/service/AutoProcessingService.kt:77:21 Unresolved reference 'broadcastStatus'.
+e: file:///D:/music/app/src/main/java/com/example/music/service/AutoProcessingService.kt:92:21 Unresolved reference 'broadcastStatus'.
+e: file:///D:/music/app/src/main/java/com/example/music/service/AutoProcessingService.kt:96:17 Unresolved reference 'updateNotification'.
+e: file:///D:/music/app/src/main/java/com/example/music/service/AutoProcessingService.kt:108:13 Unresolved reference 'updateNotification'.
+e: file:///D:/music/app/src/main/java/com/example/music/service/AutoProcessingService.kt:112:9 Unresolved reference 'broadcastStatus'.
+e: file:///D:/music/app/src/main/java/com/example/music/service/AutoProcessingService.kt:119:13 Unresolved reference 'updateNotification'.
+e: file:///D:/music/app/src/main/java/com/example/music/service/AutoProcessingService.kt:126:9 Unresolved reference 'broadcastStatus'.
+e: file:///D:/music/app/src/main/java/com/example/music/service/AutoProcessingService.kt:134:14 Unresolved reference 'updateNotification'.
+e: file:///D:/music/app/src/main/java/com/example/music/service/AutoProcessingService.kt:155:13 Unresolved reference 'updateNotification'.
+e: file:///D:/music/app/src/main/java/com/example/music/service/AutoProcessingService.kt:156:13 Unresolved reference 'broadcastStatus'.
+e: file:///D:/music/app/src/main/java/com/example/music/service/AutoProcessingService.kt:188:30 Unresolved reference 'broadcastStatus'.
+e: file:///D:/music/app/src/main/java/com/example/music/service/AutoProcessingService.kt:192:34 Unresolved reference 'broadcastStatus'.
+e: file:///D:/music/app/src/main/java/com/example/music/service/AutoProcessingService.kt:202:34 Unresolved reference 'broadcastStatus'.
+e: file:///D:/music/app/src/main/java/com/example/music/service/AutoProcessingService.kt:218:42 Unresolved reference 'broadcastStatus'.
+e: file:///D:/music/app/src/main/java/com/example/music/service/AutoProcessingService.kt:229:38 Unresolved reference 'broadcastStatus'.
+e: file:///D:/music/app/src/main/java/com/example/music/service/AutoProcessingService.kt:239:30 Unresolved reference 'broadcastStatus'.
+e: file:///D:/music/app/src/main/java/com/example/music/service/AutoProcessingService.kt:272:26 Unresolved reference 'broadcastStatus'.
+e: file:///D:/music/app/src/main/java/com/example/music/service/AutoProcessingService.kt:292:17 Unresolved reference 'broadcastStatus'.
+e: file:///D:/music/app/src/main/java/com/example/music/service/AutoProcessingService.kt:304:21 Unresolved reference 'updateNotification'.
+e: file:///D:/music/app/src/main/java/com/example/music/service/AutoProcessingService.kt:305:21 Unresolved reference 'broadcastStatus'.
+e: file:///D:/music/app/src/main/java/com/example/music/service/AutoProcessingService.kt:321:29 Unresolved reference 'broadcastStatus'.
+e: file:///D:/music/app/src/main/java/com/example/music/service/AutoProcessingService.kt:343:30 Unresolved reference 'broadcastStatus'.
+e: file:///D:/music/app/src/main/java/com/example/music/service/AutoProcessingService.kt:348:25 Unresolved reference 'broadcastStatus'.
+e: file:///D:/music/app/src/main/java/com/example/music/service/AutoProcessingService.kt:357:5 Modifier 'private' is not applicable to 'local function'.
+e: file:///D:/music/app/src/main/java/com/example/music/service/AutoProcessingService.kt:365:5 Modifier 'private' is not applicable to 'local function'.
+e: file:///D:/music/app/src/main/java/com/example/music/service/AutoProcessingService.kt:366:28 Unresolved reference 'createNotification'.
+e: file:///D:/music/app/src/main/java/com/example/music/service/AutoProcessingService.kt:380:5 Modifier 'private' is not applicable to 'local function'.
+e: file:///D:/music/app/src/main/java/com/example/music/service/AutoProcessingService.kt:390:5 Modifier 'private' is not applicable to 'local function'.
+e: file:///D:/music/app/src/main/java/com/example/music/service/AutoProcessingService.kt:402:5 Modifier 'override' is not applicable to 'local function'.
+e: file:///D:/music/app/src/main/java/com/example/music/service/AutoProcessingService.kt:407:2 Syntax error: Missing '}.
+
+[Incubating] Problems report is available at: file:///D:/music/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:compileDebugKotlin'.
+> A failure occurred while executing org.jetbrains.kotlin.compilerRunner.GradleCompilerRunnerWithWorkers$GradleKotlinCompilerWorkAction
+   > Compilation error. See log for more details
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to generate a Build Scan (Powered by Develocity).
+> Get more help at https://help.gradle.org.
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.1.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 3s
+6 actionable tasks: 1 executed, 5 up-to-date

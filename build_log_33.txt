@@ -1,0 +1,96 @@
+Configuration on demand is an incubating feature.
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :app:generateDebugResources UP-TO-DATE
+> Task :app:packageDebugResources UP-TO-DATE
+> Task :app:processDebugNavigationResources UP-TO-DATE
+> Task :app:parseDebugLocalResources UP-TO-DATE
+> Task :app:generateDebugRFile UP-TO-DATE
+> Task :app:javaPreCompileDebug UP-TO-DATE
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :app:mergeDebugAssets UP-TO-DATE
+> Task :app:compressDebugAssets UP-TO-DATE
+> Task :app:checkDebugDuplicateClasses UP-TO-DATE
+> Task :app:desugarDebugFileDependencies UP-TO-DATE
+> Task :app:mergeExtDexDebug UP-TO-DATE
+> Task :app:mergeLibDexDebug UP-TO-DATE
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+> Task :app:compileDebugNavigationResources UP-TO-DATE
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+> Task :app:mergeDebugResources UP-TO-DATE
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+> Task :app:processDebugMainManifest UP-TO-DATE
+> Task :app:processDebugManifest UP-TO-DATE
+> Task :app:processDebugManifestForPackage UP-TO-DATE
+> Task :app:processDebugResources UP-TO-DATE
+> Task :app:mergeDebugJniLibFolders UP-TO-DATE
+> Task :app:mergeDebugNativeLibs UP-TO-DATE
+> Task :app:stripDebugDebugSymbols UP-TO-DATE
+> Task :app:validateSigningDebug UP-TO-DATE
+> Task :app:writeDebugAppMetadata UP-TO-DATE
+> Task :app:writeDebugSigningConfigVersions UP-TO-DATE
+
+> Task :app:compileDebugKotlin FAILED
+e: file:///D:/music/app/src/main/java/com/example/music/ui/MainScreen.kt:43:42 Unresolved reference 'startConversion'.
+e: file:///D:/music/app/src/main/java/com/example/music/ui/MainViewModel.kt:169:9 Syntax error: Expecting member declaration.
+e: file:///D:/music/app/src/main/java/com/example/music/ui/MainViewModel.kt:169:12 Syntax error: Expecting member declaration.
+e: file:///D:/music/app/src/main/java/com/example/music/ui/MainViewModel.kt:169:13 Syntax error: Expecting member declaration.
+e: file:///D:/music/app/src/main/java/com/example/music/ui/MainViewModel.kt:169:28 Syntax error: Expecting member declaration.
+e: file:///D:/music/app/src/main/java/com/example/music/ui/MainViewModel.kt:169:31 Syntax error: Expecting member declaration.
+e: file:///D:/music/app/src/main/java/com/example/music/ui/MainViewModel.kt:169:35 Syntax error: Expecting member declaration.
+e: file:///D:/music/app/src/main/java/com/example/music/ui/MainViewModel.kt:169:37 Syntax error: Expecting member declaration.
+e: file:///D:/music/app/src/main/java/com/example/music/ui/MainViewModel.kt:171:9 Syntax error: Expecting member declaration.
+e: file:///D:/music/app/src/main/java/com/example/music/ui/MainViewModel.kt:171:23 Syntax error: Expecting member declaration.
+e: file:///D:/music/app/src/main/java/com/example/music/ui/MainViewModel.kt:171:24 Syntax error: Expecting member declaration.
+e: file:///D:/music/app/src/main/java/com/example/music/ui/MainViewModel.kt:171:30 Syntax error: Expecting member declaration.
+e: file:///D:/music/app/src/main/java/com/example/music/ui/MainViewModel.kt:171:31 Syntax error: Expecting member declaration.
+e: file:///D:/music/app/src/main/java/com/example/music/ui/MainViewModel.kt:171:42 Syntax error: Expecting member declaration.
+e: file:///D:/music/app/src/main/java/com/example/music/ui/MainViewModel.kt:171:43 Syntax error: Expecting member declaration.
+e: file:///D:/music/app/src/main/java/com/example/music/ui/MainViewModel.kt:171:45 Syntax error: Expecting member declaration.
+e: file:///D:/music/app/src/main/java/com/example/music/ui/MainViewModel.kt:171:47 Syntax error: Expecting member declaration.
+e: file:///D:/music/app/src/main/java/com/example/music/ui/MainViewModel.kt:171:47 Function declaration must have a name.
+e: file:///D:/music/app/src/main/java/com/example/music/ui/MainViewModel.kt:184:23 Unresolved label.
+e: file:///D:/music/app/src/main/java/com/example/music/ui/MainViewModel.kt:204:21 Suspend function 'suspend fun updateItemStatus(index: Int, newItem: FileItem): Unit' can only be called from a coroutine or another suspend function.
+e: file:///D:/music/app/src/main/java/com/example/music/ui/MainViewModel.kt:208:17 Suspend function 'suspend fun updateItemStatus(index: Int, newItem: FileItem): Unit' can only be called from a coroutine or another suspend function.
+e: file:///D:/music/app/src/main/java/com/example/music/ui/MainViewModel.kt:213:25 Suspend function 'suspend fun updateItemStatus(index: Int, newItem: FileItem): Unit' can only be called from a coroutine or another suspend function.
+e: file:///D:/music/app/src/main/java/com/example/music/ui/MainViewModel.kt:231:29 Suspend function 'suspend fun updateItemStatus(index: Int, newItem: FileItem): Unit' can only be called from a coroutine or another suspend function.
+e: file:///D:/music/app/src/main/java/com/example/music/ui/MainViewModel.kt:237:30 Suspend function 'suspend fun updateItemStatus(index: Int, newItem: FileItem): Unit' can only be called from a coroutine or another suspend function.
+e: file:///D:/music/app/src/main/java/com/example/music/ui/MainViewModel.kt:262:38 Suspend function 'suspend fun updateItemStatus(index: Int, newItem: FileItem): Unit' can only be called from a coroutine or another suspend function.
+e: file:///D:/music/app/src/main/java/com/example/music/ui/MainViewModel.kt:267:41 Suspend function 'suspend fun updateItemStatus(index: Int, newItem: FileItem): Unit' can only be called from a coroutine or another suspend function.
+e: file:///D:/music/app/src/main/java/com/example/music/ui/MainViewModel.kt:276:34 Suspend function 'suspend fun updateItemStatus(index: Int, newItem: FileItem): Unit' can only be called from a coroutine or another suspend function.
+e: file:///D:/music/app/src/main/java/com/example/music/ui/MainViewModel.kt:281:29 Suspend function 'suspend fun updateItemStatus(index: Int, newItem: FileItem): Unit' can only be called from a coroutine or another suspend function.
+e: file:///D:/music/app/src/main/java/com/example/music/ui/MainViewModel.kt:285:25 Suspend function 'suspend fun updateItemStatus(index: Int, newItem: FileItem): Unit' can only be called from a coroutine or another suspend function.
+e: file:///D:/music/app/src/main/java/com/example/music/ui/MainViewModel.kt:297:29 Suspend function 'suspend fun updateItemStatus(index: Int, newItem: FileItem): Unit' can only be called from a coroutine or another suspend function.
+e: file:///D:/music/app/src/main/java/com/example/music/ui/MainViewModel.kt:302:25 Suspend function 'suspend fun updateItemStatus(index: Int, newItem: FileItem): Unit' can only be called from a coroutine or another suspend function.
+e: file:///D:/music/app/src/main/java/com/example/music/ui/MainViewModel.kt:331:29 Suspend function 'suspend fun updateItemStatus(index: Int, newItem: FileItem): Unit' can only be called from a coroutine or another suspend function.
+e: file:///D:/music/app/src/main/java/com/example/music/ui/MainViewModel.kt:333:29 Suspend function 'suspend fun updateItemStatus(index: Int, newItem: FileItem): Unit' can only be called from a coroutine or another suspend function.
+e: file:///D:/music/app/src/main/java/com/example/music/ui/MainViewModel.kt:342:25 Suspend function 'suspend fun updateItemStatus(index: Int, newItem: FileItem): Unit' can only be called from a coroutine or another suspend function.
+e: file:///D:/music/app/src/main/java/com/example/music/ui/MainViewModel.kt:345:21 Suspend function 'suspend fun updateItemStatus(index: Int, newItem: FileItem): Unit' can only be called from a coroutine or another suspend function.
+e: file:///D:/music/app/src/main/java/com/example/music/ui/MainViewModel.kt:355:14 Unresolved reference '_fileList'.
+e: file:///D:/music/app/src/main/java/com/example/music/ui/MainViewModel.kt:374:1 Syntax error: Expecting a top level declaration.
+
+[Incubating] Problems report is available at: file:///D:/music/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:compileDebugKotlin'.
+> A failure occurred while executing org.jetbrains.kotlin.compilerRunner.GradleCompilerRunnerWithWorkers$GradleKotlinCompilerWorkAction
+   > Compilation error. See log for more details
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to generate a Build Scan (Powered by Develocity).
+> Get more help at https://help.gradle.org.
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.1.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 4s
+29 actionable tasks: 1 executed, 28 up-to-date
